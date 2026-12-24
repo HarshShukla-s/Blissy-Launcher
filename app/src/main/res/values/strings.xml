@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">Still</string>
+
+    <!-- Home screen -->
+    <string name="cd_open_drawer">Open all apps</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_open_phone">Open phone</string>
+    <string name="cd_open_camera">Open camera</string>
+    <string name="cd_search_apps">Search apps</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_close_drawer">Return home</string>
+    <string name="cd_close_settings">Close settings</string>
+    <string name="cd_alphabet_rail">Alphabet quick jump</string>
+    <string name="cd_battery_status">Battery level %1$d percent</string>
+
+    <string name="home_all_apps">All apps</string>
+    <string name="home_empty_pinned_title">Quiet home</string>
+    <string name="home_empty_pinned_subtitle">Long-press any app in the drawer to pin it here, or add essentials below.</string>
+    <string name="home_empty_pin_essentials">Add essentials</string>
+    <string name="home_swipe_hint">Swipe up for apps</string>
+    <string name="home_day_progress_label">%1$d%% of day</string>
+    <string name="home_battery_label">%1$d%%</string>
+
+    <!-- App Drawer -->
+    <string name="drawer_title">Apps</string>
+    <string name="drawer_search_placeholder">Search apps…</string>
+    <string name="drawer_no_matches_title">No matching apps</string>
+    <string name="drawer_no_matches_subtitle">Try a shorter name or clear the search query.</string>
+    <string name="drawer_clear_filter">Clear search</string>
+    <string name="drawer_loading">Indexing apps…</string>
+    <string name="drawer_apps_count">%1$d apps</string>
+
+    <!-- App Action Sheet -->
+    <string name="action_open">Open</string>
+    <string name="action_pin">Pin to home</string>
+    <string name="action_unpin">Unpin from home</string>
+    <string name="action_rename">Rename label</string>
+    <string name="action_move_up">Move up</string>
+    <string name="action_move_down">Move down</string>
+    <string name="action_hide">Hide from drawer</string>
+    <string name="action_unhide">Show in drawer</string>
+    <string name="action_app_info">App info</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_reset">Reset</string>
+
+    <!-- Rename dialog -->
+    <string name="rename_dialog_title">Rename label</string>
+    <string name="rename_dialog_hint">Custom name</string>
+    <string name="rename_dialog_original">Original: %1$s</string>
+
+    <!-- Settings sheet -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_system">System</string>
+    <string name="settings_section_display">Display</string>
+    <string name="settings_section_behavior">Behavior</string>
+    <string name="settings_section_hidden">Hidden apps</string>
+
+    <string name="settings_default_launcher">Set as default launcher</string>
+    <string name="settings_default_launcher_active">Still is your default launcher</string>
+    <string name="settings_default_launcher_hint">Open system home app selector</string>
+    <string name="settings_time_24h">24-hour clock</string>
+    <string name="settings_time_24h_desc">Use 14:30 instead of 2:30 PM</string>
+    <string name="settings_show_battery">Show battery</string>
+    <string name="settings_show_battery_desc">Quiet percentage beside date</string>
+    <string name="settings_show_day_bar">Day progress line</string>
+    <string name="settings_show_day_bar_desc">Hairline indicator across top</string>
+    <string name="settings_align_center">Center alignment</string>
+    <string name="settings_align_center_desc">Center clock and pinned list</string>
+    <string name="settings_auto_launch">Auto-launch single match</string>
+    <string name="settings_auto_launch_desc">Open immediately when 1 app remains</string>
+    <string name="settings_font_scale">Text spacing</string>
+    <string name="settings_font_compact">Compact</string>
+    <string name="settings_font_standard">Standard</string>
+    <string name="settings_font_spacious">Spacious</string>
+    <string name="settings_hidden_none">No hidden apps</string>
+    <string name="settings_hidden_restore">Restore</string>
+    <string name="settings_reorder_mode">Reorder pinned apps</string>
+    <string name="settings_reorder_mode_desc">Show quick move buttons on home</string>
+    <string name="settings_sound_effects">Click sound effects</string>
+    <string name="settings_sound_effects_desc">Crisp mechanical ticks on taps and dial</string>
+    <string name="settings_dark_mode">Dark chassis mode</string>
+    <string name="settings_dark_mode_desc">Switch between light paper and dark hardware</string>
+    <string name="settings_refresh_apps">Refresh app index</string>
+    <string name="settings_launch_failed">Unable to open %1$s</string>
+
+    <!-- Free Blockit Features: Focus, Suitcase, Tower, Parachute -->
+    <string name="focus_title">Focus Session</string>
+    <string name="focus_subtitle">Pick a duration, press play. Pinned apps stay in your Suitcase.</string>
+    <string name="focus_active_badge">FOCUS</string>
+    <string name="focus_start">Start Session</string>
+    <string name="focus_running_hint">Only Suitcase apps open quietly while you focus.</string>
+    <string name="focus_parachute_label">Hold for Parachute exit</string>
+    <string name="focus_parachute_done">Session ended cleanly</string>
+    <string name="focus_completed_msg">Session complete — floor added to your Tower</string>
+    <string name="focus_blocked_title">Stay in focus</string>
+    <string name="focus_blocked_body">%1$s is outside your Suitcase right now. Keep going, or open an allowed app below.</string>
+    <string name="focus_return_button">Back to Focus</string>
+    <string name="focus_suitcase_title">Suitcase</string>
+    <string name="action_suitcase_add">Add to Suitcase</string>
+    <string name="action_suitcase_remove">Remove from Suitcase</string>
+
+    <string name="tower_title">Your Tower</string>
+    <string name="tower_subtitle">Every completed focus session stacks a floor. Free forever.</string>
+    <string name="tower_total_mins">Focus mins</string>
+    <string name="tower_sessions">Sessions</string>
+    <string name="tower_streak">Day streak</string>
+    <string name="tower_empty_hint">Finish your first session on the Focus tab to raise your first orange floor.</string>
+    <string name="drawer_all_categories">All</string>
+    <string name="cd_tab_home">Home</string>
+    <string name="cd_tab_focus">Focus timer</string>
+    <string name="cd_tab_tower">Streak tower</string>
+</resources>

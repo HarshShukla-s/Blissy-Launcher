@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blockit_canvas">#FFF3F3F0</color>
+    <color name="blockit_white">#FFFFFFFF</color>
+    <color name="blockit_orange">#FFF85A3E</color>
+    <color name="blockit_ink">#FF1E1D1E</color>
+</resources>

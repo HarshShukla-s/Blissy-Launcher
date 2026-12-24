@@ -1,0 +1,6 @@
+{
+  "name": "Still",
+  "description": "Minimalist pure OLED black-and-white Android launcher inspired by Blockit for zero-distraction, instant app launching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
